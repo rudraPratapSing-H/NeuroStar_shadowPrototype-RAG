@@ -1,0 +1,100 @@
+=== Chunk 1 ===
+Section: A closer look at the hippocampus and memory
+Page: 1
+Content: Joel L. Voss *,1 , Donna J. Bridge 1 , Neal J. Cohen 2 , and John A. Walker 1 1 Northwestern University, Chicago, IL 2 University of Illinois Urbana-Champaign, Urbana, IL...
+
+=== Chunk 2 ===
+Section: Abstract
+Page: 1
+Content: Current interpretations of hippocampal memory function are blind to the fact that viewing behaviors are pervasive and complicate the relationships among perception, behavior, memory, and brain activity. For example, hippocampal activity and associative memory demands increase with stimulus complexit...
+
+=== Chunk 3 ===
+Section: A new view of memory formation
+Page: 1
+Content: Episodes of experience unfold over time and are comprised of various interrelated stimuli. Episodic memory requires binding together these stimuli and their spatial, temporal, and conceptual relationships to form coherent memory representations [1, 2]. Because perception has limited bandwidth, only ...
+
+=== Chunk 4 ===
+Section: HHS Public Access
+Page: 1
+Content: Author manuscript Trends Cogn Sci. Author manuscript; available in PMC 2018 August 01. Published in final edited form as: Trends Cogn Sci. 2017 August ; 21(8): 577–588. doi:10.1016/j.tics.2017.05.008. Author Manuscript Author Manuscript Author Manuscript Author Manuscript In this Opinion we argue th...
+
+=== Chunk 5 ===
+Section: fMRI confounds hiding in plain view
+Page: 2
+Content: Visual exploration has astonishing speed and complexity, with an average of approximately four to five visual fixations to distinct and idiosyncratically selected portions of the environment made every second [3], including during memory experiments (Figure 1A). The stimulus durations typical of mem...
+
+=== Chunk 6 ===
+Section: fMRI confounds hiding in plain view
+Page: 2
+Content: hippocampal activity correlates were identified more consistently [8], prompting researchers to conclude that “activation of the hippocampal formation… is dependent upon the type and complexity of the information presented in the stimuli being encoded” [8]. Although methodology also varied among the...
+
+=== Chunk 7 ===
+Section: fMRI confounds hiding in plain view
+Page: 2
+Content: exploration differences between the later- remembered and later-forgotten conditions, but these differences could even occur for relatively simple stimuli such as words, which are visually explored [15]. Therefore, fMRI subsequent memory effects defined by comparisons of subsequently remembered vers...
+
+=== Chunk 8 ===
+Section: fMRI confounds hiding in plain view
+Page: 2
+Content: in influencing hippocampal activity and memory in these studies. Although we have focused on memory formation, the same logic applies to memory retrieval. Viewing behavior differs for categories of retrieval such as novelty, familiarity, and recollection [16–18][19]. Viewing behavior can signal memo...
+
+=== Chunk 9 ===
+Section: fMRI confounds hiding in plain view
+Page: 2
+Content: [26]. Further, described below, individuals with hippocampal lesions demonstrate abnormal viewing behaviors, and the extent to which their memory impairments are secondary to viewing abnormality requires careful analysis of viewing behavior. Thus, regardless of the methods used to investigate the br...
+
+=== Chunk 10 ===
+Section: fMRI confounds hiding in plain view
+Page: 2
+Content: need reconsideration remains to be seen, the main point that we wish to make is that efforts to account for viewing behavior will yield richer understanding of the cognitive and neural mechanisms for memory than can be achieved when viewing behavior is ignored....
+
+=== Chunk 11 ===
+Section: Evidence linking the hippocampus to viewing behavior
+Page: 4
+Content: Neural recordings obtained directly from the hippocampus via depth electrodes in nonhuman primates and in humans have indicated that viewing behavior is strongly related to hippocampal activity (reviewed in [28]). For instance, visual fixations are associated with evoked activity of hippocampus and ...
+
+=== Chunk 12 ===
+Section: Evidence linking the hippocampus to viewing behavior
+Page: 4
+Content: made per trial [38]. Furthermore, this relationship between hippocampal activity and viewing was present for novel faces, but not repeated faces, suggesting that hippocampal activity reflected the role of viewing behavior in memory formation. Notably, had viewing not been measured in this study, a s...
+
+=== Chunk 13 ===
+Section: Hippocampal contributions to exploratory viewing for memory formation
+Page: 5
+Content: The aforementioned findings establish an association between hippocampal activity and viewing behavior during memory formation, but what is the nature of this association? Particularly, does the hippocampus have any direct role in driving viewing behavior, or is its association with viewing merely a...
+
+=== Chunk 14 ===
+Section: Hippocampal contributions to exploratory viewing for memory formation
+Page: 5
+Content: several mechanisms by which these signals could benefit memory formation. For example, building an episodic memory requires binding together various features that are individually experienced across space and time. Therefore, an ongoing memory for these features and their relationships would allow a...
+
+=== Chunk 15 ===
+Section: Hippocampal contributions to exploratory viewing for memory formation
+Page: 5
+Content: allow further encoding of their relationships). Thus, the contribution of hippocampal online memory representation to exploration could be particularly suited to the construction of episodic memories with high cohesiveness among constituent parts (Figure 2). Direct evidence for the role of these onl...
+
+=== Chunk 16 ===
+Section: Hippocampal contributions to exploratory viewing for memory formation
+Page: 5
+Content: in the same visual displays), and are associated with hippocampal fMRI activity [54]. Iterative viewing patterns are also disrupted in individuals with bilateral hippocampal lesions [54]. In a study using concurrent eye-movement tracking and fMRI, trial-to-trial fluctuations in iterative viewing of ...
+
+=== Chunk 17 ===
+Section: Hippocampal contributions to exploratory viewing for memory formation
+Page: 5
+Content: associated with short-delay memory retrieval from fronto-parietal activity associated with specific memory-related viewing patterns during subsequent exploration. Although relatively artificial circumstances were needed to separate memory from exploratory viewing (as these normally occur rapidly and...
+
+=== Chunk 18 ===
+Section: Concluding remarks
+Page: 7
+Content: We first considered several possible ramifications of viewing behavior in memory experiments that do not either control or measure it, despite using stimuli that promote complex viewing patterns. Viewing determines the nature of visual input and therefore has substantial face validity as a key facto...
+
+=== Chunk 19 ===
+Section: Concluding remarks
+Page: 7
+Content: dynamic that is likely fundamental to normal memory and hippocampal function. While necessary, specifying the relationships among memory formation, exploratory viewing, and the hippocampus will be challenging [see Outstanding Questions ]. The fact that viewing behavior is so highly correlated with k...
+
+=== Chunk 20 ===
+Section: Concluding remarks
+Page: 7
+Content: which is a crucial aspect of memory formation. Exploratory viewing is thus not a confound to be eliminated, but is a crucial target for study if we are to develop a complete account of the cognitive and neural mechanisms for memory formation....
+
